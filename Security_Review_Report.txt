@@ -23,6 +23,7 @@ B. Store passwords using a strong password-hashing algorithm such as Argon2 or b
 C. Never hardcode real credentials.
 D. Use environment variables or a secure secrets manager for sensitive configuration.
 E. Handle database errors safely.
+F. Use PBKDF2 password hashing with a unique random salt for secure password verification.
 
 4. CONCLUSION
 This review demonstrates common security weaknesses in login systems and explains how secure coding practices can reduce application security risks.
