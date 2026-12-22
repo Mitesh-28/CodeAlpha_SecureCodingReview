@@ -1,0 +1,34 @@
+
+PROJECT: Secure Coding Review
+ORGANIZATION: CodeAlpha
+
+1. INTRODUCTION
+This project reviews a sample Python login system to identify security weaknesses and recommend secure coding practices.
+
+2. VULNERABILITIES IDENTIFIED
+
+A. SQL Injection
+The application directly combines user input with an SQL query. This can allow malicious input to change the intended database query.
+
+B. Hardcoded Credentials
+The program contains a fixed username and password. Hardcoded credentials are difficult to manage securely and can be exposed.
+
+C. Plain Text Password Storage Risk
+The example does not demonstrate secure password hashing or verification.
+
+3. RECOMMENDATIONS
+
+A. Use parameterized SQL queries.
+B. Store passwords using a strong password-hashing algorithm such as Argon2 or bcrypt.
+C. Never hardcode real credentials.
+D. Use environment variables or a secure secrets manager for sensitive configuration.
+E. Handle database errors safely.
+
+4. CONCLUSION
+This review demonstrates common security weaknesses in login systems and explains how secure coding practices can reduce application security risks.
+
+5. TOOLS USED
+- Python
+- SQLite
+- Notepad
+- Manual Code Review
